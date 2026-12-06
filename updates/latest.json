@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "channel": "111",
+  "applicationId": "io.github.wq70.ephone",
+  "apk": {
+    "file": "EPhone-111-1.0.5.apk",
+    "versionCode": 6,
+    "versionName": "1.0.5",
+    "sha256": "3a639e325a7f6dbe693b9cd938a0f5fc6eee4768a686835f722b2463a880e4ca"
+  },
+  "web": {
+    "file": "EPhone-web-6-1.zip",
+    "revision": 1,
+    "apkVersionCode": 6,
+    "sha256": "6519c2fa57b519b96ed0f180b6b58573c6ac0b255e3d5de42675504e1e2eec45"
+  }
+}
